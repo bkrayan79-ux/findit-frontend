@@ -1,0 +1,54 @@
+/* Styles generaux de FindIt */
+:root {
+  --findit-bleu: #0d6efd;
+  --findit-fonce: #0b2545;
+}
+
+body {
+  background-color: #f5f7fb;
+  min-height: 100vh;
+}
+
+#app {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+main {
+  flex: 1;
+}
+
+.hero {
+  background: linear-gradient(135deg, #0b2545 0%, #0d6efd 100%);
+  color: white;
+  border-radius: 1rem;
+}
+
+.carte-objet img,
+.photo-objet {
+  height: 180px;
+  object-fit: cover;
+}
+
+.sans-photo {
+  height: 180px;
+  background: #e9ecef;
+  color: #adb5bd;
+  font-size: 3rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.carte-objet {
+  transition: transform 0.15s;
+}
+
+.carte-objet:hover {
+  transform: translateY(-3px);
+}
+
+.formulaire-centre {
+  max-width: 480px;
+}
